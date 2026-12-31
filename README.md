@@ -2,7 +2,7 @@
 
 Kids/Teens SafeGuard is a parental-control project. A parent uses a website to choose which websites and apps a child or teen may use. The Windows program and the Android app follow those rules on the device.
 
-This repository holds the final versions of three parts: the parent website, the Windows 4.0.1 program, and the Android 2.1.0 app. Ready-to-install builds are in `downloads/`.
+This repository holds the final versions of three parts: the parent website, the Windows 4.0.1 program, and the Android 2.1.0 app. Ready-to-install builds are in `downloads/`. The `python-lessons/` folder contains beginner Python lessons and study notes.
 
 Signing keys, API keys, passwords, and user data are not included.
 
@@ -14,6 +14,7 @@ Signing keys, API keys, passwords, and user data are not included.
 | `windows/` | The Windows 4.0.1 program, written in Python. It includes a built-in installer, a build script, a repair script, and tests. |
 | `android/` | The Android 2.1.0 app, written in Java. It includes the app source, pictures, fonts, a build script, and a test. |
 | `downloads/` | The ready-to-install Windows program and Android app. |
+| `python-lessons/` | Beginner Python lessons, a runnable learning project, and HTML/PDF study notes. |
 
 ## Downloads
 
