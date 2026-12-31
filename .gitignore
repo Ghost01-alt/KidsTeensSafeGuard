@@ -1,0 +1,43 @@
+# Build output and caches
+build/
+dist/
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+.wrangler/
+*.class
+*.apk
+*.apk.idsig
+*.exe
+*.log
+*.zip
+
+# Ready-to-install builds kept in the repo
+!downloads/KidsTeensSafeGuard-4.0.1.exe
+!downloads/KidsTeensSafeGuard-2.1.0.apk
+
+# Secrets and local configuration
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keystore-password.txt
+*password*.txt
+*secret*.txt
+settings.json
+device.json
+device.json.bak
+ipc_secret.key
+
+# User data
+*.db
+*.sqlite
+*.sqlite3
+backup*/
