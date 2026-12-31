@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kids/Teens SafeGuard</string>
+    <string name="accessibility_desc">Detects when a parent-blocked app opens so Kids/Teens SafeGuard can show the Blocked by parent screen. Does not read screen text or passwords.</string>
+</resources>

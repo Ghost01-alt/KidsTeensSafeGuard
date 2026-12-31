@@ -1,0 +1,25 @@
+name = "kidsteens-safeguard"
+main = "worker.js"
+compatibility_date = "2026-12-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "YOUR_D1_DATABASE_NAME"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[kv_namespaces]]
+binding = "FILES"
+id = "YOUR_KV_NAMESPACE_ID"
+
+# Set the activation email secret without committing it:
+#   npx wrangler secret put RESEND_API_KEY
+
+# Optional: Cloudflare Email Sending for password-reset emails.
+# [[send_email]]
+# name = "EMAIL"
+
+# [vars]
+# RESET_EMAIL_FROM = "Kids/Teens SafeGuard <noreply@example.com>"
+
+[observability]
+enabled = true
