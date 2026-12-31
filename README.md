@@ -2,9 +2,9 @@
 
 Kids/Teens SafeGuard is a parental-control project. A parent uses a website to choose which websites and apps a child or teen may use. The Windows program and the Android app follow those rules on the device.
 
-This repository holds the **source code** and Kizito's Python learning files. Built downloads (`.exe` and `.apk` files) are **not** stored in the repo. You build those yourself from the source, or download them from the live website after they have been uploaded there.
+This repository holds the final versions of three parts: the parent website, the Windows 4.0.1 program, and the Android 2.1.0 app. Ready-to-install builds are in `downloads/`.
 
-Signing keys, API keys, passwords, and user data are also not included.
+Signing keys, API keys, passwords, and user data are not included.
 
 ## What is in each folder
 
@@ -13,7 +13,13 @@ Signing keys, API keys, passwords, and user data are also not included.
 | `website/` | The parent website. It runs on Cloudflare as a Worker (a small server program). Parents log in here, manage devices, and download the apps. |
 | `windows/` | The Windows 4.0.1 program, written in Python. It includes a built-in installer, a build script, a repair script, and tests. |
 | `android/` | The Android 2.1.0 app, written in Java. It includes the app source, pictures, fonts, a build script, and a test. |
-| `python-lessons/` | Beginner Python lessons, study notes, and an earlier learning project that blocks apps and websites. |
+| `downloads/` | The ready-to-install Windows program and Android app. |
+
+## Downloads
+
+**Windows:** Open `downloads/KidsTeensSafeGuard-4.0.1.exe`, right-click it, choose **Run as administrator**, and follow the installer. After it is installed, enter the activation key from the parent website when the program asks for it.
+
+**Android:** Copy `downloads/KidsTeensSafeGuard-2.1.0.apk` to the phone, open it, and allow install from this source if Android asks. Open the app and enter the activation key from the parent website.
 
 ## Website
 
@@ -25,7 +31,7 @@ Signing keys, API keys, passwords, and user data are also not included.
 5. Set the Resend secret: `npx wrangler secret put RESEND_API_KEY`
 6. Deploy: `npx wrangler deploy`
 
-The website can also serve built Windows and Android downloads from KV. Upload your own builds to make downloads available. The optional older `background.jpg` asset is not included.
+The website can also serve the Windows and Android downloads from KV. Upload the files from `downloads/` to make those downloads available. The optional older `background.jpg` asset is not included.
 
 ## Windows
 
